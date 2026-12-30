@@ -1,0 +1,101 @@
+{
+  "summary": [
+    {
+      "model": "opening_only",
+      "examples": 20,
+      "correct": 7,
+      "false_fits": 13,
+      "false_skips": 0,
+      "clarifications": 0
+    },
+    {
+      "model": "review",
+      "examples": 20,
+      "correct": 20,
+      "false_fits": 0,
+      "false_skips": 0,
+      "clarifications": 6
+    }
+  ],
+  "errors": [
+    {
+      "model": "opening_only",
+      "id": "W01",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W05",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W06",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W07",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W08",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W09",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W10",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W12",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W13",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W14",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W15",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W16",
+      "expected": "ASK",
+      "predicted": "FIT"
+    },
+    {
+      "model": "opening_only",
+      "id": "W18",
+      "expected": "SKIP",
+      "predicted": "FIT"
+    }
+  ],
+  "wrong_reasons": []
+}

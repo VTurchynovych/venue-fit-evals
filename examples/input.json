@@ -1,0 +1,751 @@
+[
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "19:30"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W01"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W02"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "19:45"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W03"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "18:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W04"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "19:15"
+            ],
+            [
+              2,
+              "19:20",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W05"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": [
+            "2026-12-16"
+          ]
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W06"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": false,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W07"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": false,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W08"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W09"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-11-15T17:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W10"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-11-16T17:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W11"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-16T17:01Z"
+      }
+    ],
+    "id": "W12"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "host",
+        "kind": "calls",
+        "value": false,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W13"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "board",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "09:00",
+              "19:15"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W14"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": false,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W15"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": "yes",
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W16"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T22:40Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "22:00",
+              "02:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W17"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T22:40Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "22:00",
+              "02:00"
+            ]
+          ],
+          "closed": [
+            "2026-12-17"
+          ]
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W18"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "19:20"
+            ],
+            [
+              2,
+              "19:20",
+              "20:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      }
+    ],
+    "id": "W19"
+  },
+  {
+    "zone": "Europe/Warsaw",
+    "start": "2026-12-16T18:00Z",
+    "as_of": "2026-12-16T17:00Z",
+    "minutes": 45,
+    "evidence": [
+      {
+        "id": "desk",
+        "kind": "hours",
+        "value": {
+          "week": [
+            [
+              2,
+              "08:00",
+              "21:00"
+            ]
+          ],
+          "closed": []
+        },
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "rules",
+        "kind": "calls",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "room",
+        "kind": "quiet",
+        "value": true,
+        "checked": "2026-12-15T12:00Z"
+      },
+      {
+        "id": "host",
+        "kind": "calls",
+        "value": false,
+        "checked": "2026-12-17T17:01Z"
+      }
+    ],
+    "id": "W20"
+  }
+]

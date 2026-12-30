@@ -1,0 +1,82 @@
+[
+  {
+    "id": "W01",
+    "decision": "FIT"
+  },
+  {
+    "id": "W02",
+    "decision": "FIT"
+  },
+  {
+    "id": "W03",
+    "decision": "FIT"
+  },
+  {
+    "id": "W04",
+    "decision": "SKIP"
+  },
+  {
+    "id": "W05",
+    "decision": "FIT"
+  },
+  {
+    "id": "W06",
+    "decision": "FIT"
+  },
+  {
+    "id": "W07",
+    "decision": "FIT"
+  },
+  {
+    "id": "W08",
+    "decision": "FIT"
+  },
+  {
+    "id": "W09",
+    "decision": "FIT"
+  },
+  {
+    "id": "W10",
+    "decision": "FIT"
+  },
+  {
+    "id": "W11",
+    "decision": "FIT"
+  },
+  {
+    "id": "W12",
+    "decision": "FIT"
+  },
+  {
+    "id": "W13",
+    "decision": "FIT"
+  },
+  {
+    "id": "W14",
+    "decision": "FIT"
+  },
+  {
+    "id": "W15",
+    "decision": "FIT"
+  },
+  {
+    "id": "W16",
+    "decision": "FIT"
+  },
+  {
+    "id": "W17",
+    "decision": "FIT"
+  },
+  {
+    "id": "W18",
+    "decision": "FIT"
+  },
+  {
+    "id": "W19",
+    "decision": "FIT"
+  },
+  {
+    "id": "W20",
+    "decision": "FIT"
+  }
+]

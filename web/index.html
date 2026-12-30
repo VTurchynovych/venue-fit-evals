@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Can I finish my call here? · Venue fit</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand"><svg aria-hidden="true" viewBox="0 0 42 36" width="35" height="30"><path d="M2 32V16a14 14 0 0 1 28 0v16M11 32V16a5 5 0 0 1 10 0v16M40 1v31" fill="none" stroke="currentColor" stroke-width="4"/></svg>Venue fit</div>
+    <div class="switch" aria-label="Language"><button id="en" lang="en">EN</button><button id="pl" lang="pl">PL</button></div>
+  </header>
+  <main>
+    <h1 id="question">Can I finish my call here?</h1>
+    <p id="subtitle"></p>
+    <section class="layout">
+      <aside>
+        <div class="row"><label for="scenario" id="caseLabel"></label><span id="counter"></span></div>
+        <div class="row picker">
+          <button id="prev" class="arrow">←</button>
+          <select id="scenario"></select>
+          <button id="next" class="arrow">→</button>
+        </div>
+      </aside>
+      <article id="ticket">
+        <div class="row" id="call"></div>
+        <div id="clock"></div>
+        <div id="rail"></div>
+        <div class="row" id="ruler"></div>
+        <div id="gap"></div>
+        <div class="contrast"><div id="simple"></div><div id="policy"></div></div>
+      </article>
+      <div id="explain">
+        <h2 id="basis"></h2>
+        <div id="details"></div>
+        <p id="note"></p>
+      </div>
+    </section>
+    <section id="score">
+      <h2 id="scoreTitle"></h2>
+      <div id="table"></div>
+      <div class="row foot">
+        <p id="caveat"></p><button id="download"></button>
+      </div>
+    </section>
+    <div class="sr" id="live" role="status" aria-atomic="true"></div>
+    <noscript>Open examples/report.json for the offline results.</noscript>
+  </main>
+</body>
+</html>

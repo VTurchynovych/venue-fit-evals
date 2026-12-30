@@ -1,0 +1,21 @@
+id,decision,reason,en,pl
+W01,SKIP,closed,Closes 15 minutes early,Zamknięcie 15 minut za wcześnie
+W02,FIT,verified,Room available all evening,Sala dostępna przez cały wieczór
+W03,FIT,verified,Ends right at closing time,Koniec dokładnie o zamknięciu
+W04,SKIP,closed,Already closed,Lokal już zamknięty
+W05,SKIP,closed,Five-minute break,Pięć minut przerwy
+W06,SKIP,closed,Closed for one day,Jednodniowe zamknięcie
+W07,SKIP,no_calls,Calls prohibited,Rozmowy zabronione
+W08,SKIP,no_quiet,No quiet room,Brak cichej sali
+W09,ASK,missing,Room status unknown,Brakuje informacji o sali
+W10,ASK,stale,Hours checked 31 days ago,Godziny sprzed 31 dni
+W11,FIT,verified,Exactly 30 days old,Dokładnie 30 dni
+W12,ASK,future,Room check arrived too late,Potwierdzenie po czasie
+W13,ASK,conflict,Two versions of the call rules,Sprzeczne zasady rozmów
+W14,ASK,conflict,Disputed closing time,Sprzeczne godziny zamknięcia
+W15,SKIP,no_calls,Ban with no room status,Zakaz i brak danych o sali
+W16,ASK,invalid,Text in a yes or no field,Błędny format odpowiedzi
+W17,FIT,verified,Across midnight,Połączenie przez północ
+W18,SKIP,closed,Closure starts at midnight,Zamknięcie od północy
+W19,FIT,verified,Two slots meet back to back,Dwa przedziały bez przerwy
+W20,FIT,verified,A later change to the rules,Późniejsza zmiana zasad

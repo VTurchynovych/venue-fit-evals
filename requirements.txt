@@ -1,0 +1,2 @@
+# Linux and macOS normally provide the IANA timezone database.
+tzdata>=2025.2; sys_platform == "win32"
